@@ -1,0 +1,23 @@
+:root{--o:#ff8a00;--r:#ff2d2d;--line:#ffffff1c;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:#000 radial-gradient(ellipse at top,#321005,#000 55%) fixed;color:#f4f1ef;font:16px/1.5 'Hind Siliguri',sans-serif;padding-bottom:84px}
+h1,h2,h3,.logo{font-family:'Chakra Petch','Hind Siliguri',sans-serif;line-height:1.2}a{color:var(--o);text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:8px;align-items:center;color:#fff}main{max-width:960px;margin:auto;padding:16px}
+.hero{padding:32px 0}.hero h1{font-size:clamp(2.6rem,12vw,5rem);margin:0;font-style:italic;text-shadow:0 0 24px var(--r);animation:glow 2.5s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 8px var(--o)}}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:#ffffff0d;border:1px solid var(--line);border-radius:14px;padding:14px;backdrop-filter:blur(10px);margin-bottom:10px;overflow-wrap:anywhere}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.av{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#40180c;display:grid;place-items:center;font-weight:700}
+.badge{border:1px solid var(--o);color:var(--o);border-radius:4px;padding:0 6px;font-size:.8rem}.on{color:#42e67a}
+button,.btn{background:linear-gradient(90deg,var(--r),var(--o));color:#fff;border:0;border-radius:8px;padding:9px 14px;font:600 .95rem 'Hind Siliguri',sans-serif;cursor:pointer;display:inline-block;transition:transform .15s}
+button:active,.btn:active{transform:scale(.95)}button:disabled{opacity:.5}.alt{background:#ffffff18}
+input,select,textarea{width:100%;background:#140b08;color:#fff;border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;margin:4px 0 10px}
+input[type=checkbox]{width:auto;margin-right:8px}label{display:block}:focus-visible{outline:2px solid var(--o)}
+.bubble{max-width:80%;width:fit-content;white-space:pre-wrap}.me{margin-left:auto;background:#ff5a1f33}small{color:#b9aaa4}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0d0604ee;border-top:1px solid var(--r);padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;text-align:center;padding:8px 2px;color:#c9bbb5;font-size:.75rem}nav a.sel{color:var(--o)}
+i{font-style:normal;color:#fff;background:var(--r);border-radius:9px;font-size:.7rem;padding:0 5px}i:empty{display:none}
+#toast{position:fixed;bottom:90px;left:16px;right:16px;max-width:420px;margin:auto;background:#3a140a;border:1px solid var(--o);border-radius:8px;padding:10px;display:none}
+.loader{width:48px;height:48px;margin:25vh auto;border:4px solid var(--line);border-top-color:var(--o);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
