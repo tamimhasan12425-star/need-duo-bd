@@ -119,7 +119,7 @@ async announce(f,d){await q(sb.from('announcements').insert({body:d.body}));awai
 search(f,d){location.hash='admin/'+encodeURIComponent(d.term)}
 };
 const actions={
- send:id=>q(sb.from('requests').insert({sender:user.id,receiver:id})),
+  async send(id){if(!me){toast(L('Create your profile first','আগে প্রোফাইল তৈরি করুন'));location.hash='edit';return}await q(sb.from('requests').insert({sender:user.id,receiver:id}))},
  accepted:id=>q(sb.from('requests').update({status:'accepted'}).eq('id',id)),
  rejected:id=>q(sb.from('requests').update({status:'rejected'}).eq('id',id)),
  async block(id){if(!confirm(L('Block this player?','ব্লক করবেন?')))return;await q(sb.from('blocks').insert({blocker:user.id,blocked:id}));location.hash='blocked'},
